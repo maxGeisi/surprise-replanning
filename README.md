@@ -9,6 +9,8 @@ its action chunk and replans.
 Same start and same pushes on both sides; left replans every 16 steps, right also replans when surprised (red dots).
 One hand-picked episode, the numbers below are over 300 episodes. [mp4](media/demo.mp4)
 
+Short walkthrough video: https://youtu.be/0Y6xSUh-DZ8
+
 ## Background
 
 Diffusion Policy and similar policies predict a chunk of future actions and execute several of them before looking
